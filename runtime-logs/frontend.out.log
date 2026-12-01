@@ -1,0 +1,18 @@
+
+> enterprise-helpdesk-frontend@0.1.0 dev
+> vite --host 127.0.0.1
+
+
+  VITE v7.3.8  ready in 988 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+  ➜  press h + enter to show help
+9:36:23 PM [vite] vite.config.js changed, restarting server...
+9:36:23 PM [vite] (client) page reload index.html
+9:36:23 PM [vite] (client) hmr update /src/App.vue
+9:36:23 PM [vite] (client) hmr update /src/assets/main.css
+9:36:23 PM [vite] (client) page reload src/services/authApi.js
+9:36:23 PM [vite] (client) page reload src/services/ticketApi.js
+9:36:23 PM [vite] (client) page reload src/main.js
+9:36:23 PM [vite] server restarted.
+9:40:09 PM [vite] (client) page reload index.html

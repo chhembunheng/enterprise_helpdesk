@@ -41,7 +41,11 @@ public class TicketServiceImpl implements TicketService {
             Ticket ticket = new Ticket();
             ticket.setTitle(createTicketResponse.title());
             ticket.setDescription(createTicketResponse.description());
-            ticket.setStatus("OPEN");
+            ticket.setStatus(createTicketResponse.status() == null ? "OPEN" : createTicketResponse.status());
+            ticket.setDepartment(createTicketResponse.department());
+            ticket.setAssignedTo(createTicketResponse.assignedTo());
+            ticket.setDueDate(createTicketResponse.dueDate());
+            ticket.setPriority(createTicketResponse.priority() == null ? "MEDIUM" : createTicketResponse.priority());
             ticket.setCreatedBy(currentUserId());
             ticket.setUpdatedBy(ticket.getCreatedBy());
 
@@ -78,6 +82,18 @@ public class TicketServiceImpl implements TicketService {
             }
             if (updateTicketResponse.status() != null) {
                 ticket.setStatus(updateTicketResponse.status());
+            }
+            if (updateTicketResponse.department() != null) {
+                ticket.setDepartment(updateTicketResponse.department());
+            }
+            if (updateTicketResponse.assignedTo() != null) {
+                ticket.setAssignedTo(updateTicketResponse.assignedTo());
+            }
+            if (updateTicketResponse.dueDate() != null) {
+                ticket.setDueDate(updateTicketResponse.dueDate());
+            }
+            if (updateTicketResponse.priority() != null) {
+                ticket.setPriority(updateTicketResponse.priority());
             }
 
             return ticketMapper.toResponse(ticketRepository.save(ticket));

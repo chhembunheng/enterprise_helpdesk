@@ -5,6 +5,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import com.stk.ticket_service.service.TicketService;
 import com.stk.ticket_service.dto.CreateTicketResponse;
+import java.time.LocalDate;
 
 @SpringBootTest
 @org.springframework.transaction.annotation.Transactional
@@ -20,7 +21,10 @@ class TicketServiceApplicationTests {
 
     @Test
     void testCreateTicket() {
-        ticketService.createTicket(new CreateTicketResponse("Test Title", "Test Description", "OPEN"));
+        ticketService.createTicket(new CreateTicketResponse(
+            "Test Title", "Test Description", "OPEN", "IT", "agent@example.com",
+            LocalDate.now().plusDays(1), "HIGH"
+        ));
     }
 
 }
