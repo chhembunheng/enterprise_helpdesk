@@ -20,5 +20,23 @@ services:
       timeout: 5s
       retries: 10
 
+  auth-postgres:
+    image: postgres:17-alpine
+    container_name: enterprise-helpdesk-auth-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 1234
+      POSTGRES_DB: auth_db
+    ports:
+      - "5433:5432"
+    volumes:
+      - auth-pgdata:/var/lib/postgresql/data
+
 volumes:
   pgdata:
+<<<<<<< Updated upstream
+=======
+  auth-pgdata:
+
+>>>>>>> Stashed changes

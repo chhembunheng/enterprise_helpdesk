@@ -1,0 +1,569 @@
+9:44:03 PM [vite] (client) Pre-transform error: Error parsing JavaScript expression: Unterminated string constant. (1:32)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:25:75
+  23 |            <h1>Helpdesk workspace</h1><small>{{ user.email }}</small>
+  24 |          </div>
+  25 |          <div class="actions"><button class="secondary" @click="toggle">{{ theme === 'dark' ? '☀ Light' : '◐
+     |                                                                             ^
+  26 |              Dark'}}</button><button class="secondary" @click="load">Refresh</button><button class="secondary"
+  27 |              @click="logout">Sign out</button></div>
+9:44:03 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:32)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:25:75
+  23 |            <h1>Helpdesk workspace</h1><small>{{ user.email }}</small>
+  24 |          </div>
+  25 |          <div class="actions"><button class="secondary" @click="toggle">{{ theme === 'dark' ? '☀ Light' : '◐
+     |                                                                             ^
+  26 |              Dark'}}</button><button class="secondary" @click="load">Refresh</button><button class="secondary"
+  27 |              @click="logout">Sign out</button></div>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:04 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:32)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:25:75
+  23 |            <h1>Helpdesk workspace</h1><small>{{ user.email }}</small>
+  24 |          </div>
+  25 |          <div class="actions"><button class="secondary" @click="toggle">{{ theme === 'dark' ? '☀ Light' : '◐
+     |                                                                             ^
+  26 |              Dark'}}</button><button class="secondary" @click="load">Refresh</button><button class="secondary"
+  27 |              @click="logout">Sign out</button></div>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:04 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:32)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:25:75
+  23 |            <h1>Helpdesk workspace</h1><small>{{ user.email }}</small>
+  24 |          </div>
+  25 |          <div class="actions"><button class="secondary" @click="toggle">{{ theme === 'dark' ? '☀ Light' : '◐
+     |                                                                             ^
+  26 |              Dark'}}</button><button class="secondary" @click="load">Refresh</button><button class="secondary"
+  27 |              @click="logout">Sign out</button></div>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:04 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:32)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:25:75
+  23 |            <h1>Helpdesk workspace</h1><small>{{ user.email }}</small>
+  24 |          </div>
+  25 |          <div class="actions"><button class="secondary" @click="toggle">{{ theme === 'dark' ? '☀ Light' : '◐
+     |                                                                             ^
+  26 |              Dark'}}</button><button class="secondary" @click="load">Refresh</button><button class="secondary"
+  27 |              @click="logout">Sign out</button></div>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:04 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:32)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:25:75
+  23 |            <h1>Helpdesk workspace</h1><small>{{ user.email }}</small>
+  24 |          </div>
+  25 |          <div class="actions"><button class="secondary" @click="toggle">{{ theme === 'dark' ? '☀ Light' : '◐
+     |                                                                             ^
+  26 |              Dark'}}</button><button class="secondary" @click="load">Refresh</button><button class="secondary"
+  27 |              @click="logout">Sign out</button></div>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:05 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:32)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:25:75
+  23 |            <h1>Helpdesk workspace</h1><small>{{ user.email }}</small>
+  24 |          </div>
+  25 |          <div class="actions"><button class="secondary" @click="toggle">{{ theme === 'dark' ? '☀ Light' : '◐
+     |                                                                             ^
+  26 |              Dark'}}</button><button class="secondary" @click="load">Refresh</button><button class="secondary"
+  27 |              @click="logout">Sign out</button></div>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:05 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:32)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:25:75
+  23 |            <h1>Helpdesk workspace</h1><small>{{ user.email }}</small>
+  24 |          </div>
+  25 |          <div class="actions"><button class="secondary" @click="toggle">{{ theme === 'dark' ? '☀ Light' : '◐
+     |                                                                             ^
+  26 |              Dark'}}</button><button class="secondary" @click="load">Refresh</button><button class="secondary"
+  27 |              @click="logout">Sign out</button></div>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:05 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:32)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:25:75
+  23 |            <h1>Helpdesk workspace</h1><small>{{ user.email }}</small>
+  24 |          </div>
+  25 |          <div class="actions"><button class="secondary" @click="toggle">{{ theme === 'dark' ? '☀ Light' : '◐
+     |                                                                             ^
+  26 |              Dark'}}</button><button class="secondary" @click="load">Refresh</button><button class="secondary"
+  27 |              @click="logout">Sign out</button></div>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:05 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:32)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:25:75
+  23 |            <h1>Helpdesk workspace</h1><small>{{ user.email }}</small>
+  24 |          </div>
+  25 |          <div class="actions"><button class="secondary" @click="toggle">{{ theme === 'dark' ? '☀ Light' : '◐
+     |                                                                             ^
+  26 |              Dark'}}</button><button class="secondary" @click="load">Refresh</button><button class="secondary"
+  27 |              @click="logout">Sign out</button></div>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:05 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:32)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:25:75
+  23 |            <h1>Helpdesk workspace</h1><small>{{ user.email }}</small>
+  24 |          </div>
+  25 |          <div class="actions"><button class="secondary" @click="toggle">{{ theme === 'dark' ? '☀ Light' : '◐
+     |                                                                             ^
+  26 |              Dark'}}</button><button class="secondary" @click="load">Refresh</button><button class="secondary"
+  27 |              @click="logout">Sign out</button></div>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:06 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:32)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:25:75
+  23 |            <h1>Helpdesk workspace</h1><small>{{ user.email }}</small>
+  24 |          </div>
+  25 |          <div class="actions"><button class="secondary" @click="toggle">{{ theme === 'dark' ? '☀ Light' : '◐
+     |                                                                             ^
+  26 |              Dark'}}</button><button class="secondary" @click="load">Refresh</button><button class="secondary"
+  27 |              @click="logout">Sign out</button></div>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:06 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:32)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:25:75
+  23 |            <h1>Helpdesk workspace</h1><small>{{ user.email }}</small>
+  24 |          </div>
+  25 |          <div class="actions"><button class="secondary" @click="toggle">{{ theme === 'dark' ? '☀ Light' : '◐
+     |                                                                             ^
+  26 |              Dark'}}</button><button class="secondary" @click="load">Refresh</button><button class="secondary"
+  27 |              @click="logout">Sign out</button></div>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:27 PM [vite] (client) Pre-transform error: Error parsing JavaScript expression: Unterminated string constant. (1:17)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:47:95
+  45 |            <article v-for="t in c.tickets" :key="t.id" class="card">
+  46 |              <div class="badges"><b
+  47 |                  :class="`priority ${t.priority?.toLowerCase()}`">{{ t.priority }}</b><span>{{ t.department || 'No
+     |                                                                                                 ^
+  48 |                  department'}}</span></div>
+  49 |              <h4>{{ t.title }}</h4>
+9:44:27 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:17)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:47:95
+  45 |            <article v-for="t in c.tickets" :key="t.id" class="card">
+  46 |              <div class="badges"><b
+  47 |                  :class="`priority ${t.priority?.toLowerCase()}`">{{ t.priority }}</b><span>{{ t.department || 'No
+     |                                                                                                 ^
+  48 |                  department'}}</span></div>
+  49 |              <h4>{{ t.title }}</h4>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:28 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:17)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:47:95
+  45 |            <article v-for="t in c.tickets" :key="t.id" class="card">
+  46 |              <div class="badges"><b
+  47 |                  :class="`priority ${t.priority?.toLowerCase()}`">{{ t.priority }}</b><span>{{ t.department || 'No
+     |                                                                                                 ^
+  48 |                  department'}}</span></div>
+  49 |              <h4>{{ t.title }}</h4>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:28 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:17)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:47:95
+  45 |            <article v-for="t in c.tickets" :key="t.id" class="card">
+  46 |              <div class="badges"><b
+  47 |                  :class="`priority ${t.priority?.toLowerCase()}`">{{ t.priority }}</b><span>{{ t.department || 'No
+     |                                                                                                 ^
+  48 |                  department'}}</span></div>
+  49 |              <h4>{{ t.title }}</h4>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:28 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:17)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:47:95
+  45 |            <article v-for="t in c.tickets" :key="t.id" class="card">
+  46 |              <div class="badges"><b
+  47 |                  :class="`priority ${t.priority?.toLowerCase()}`">{{ t.priority }}</b><span>{{ t.department || 'No
+     |                                                                                                 ^
+  48 |                  department'}}</span></div>
+  49 |              <h4>{{ t.title }}</h4>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:29 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:17)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:47:95
+  45 |            <article v-for="t in c.tickets" :key="t.id" class="card">
+  46 |              <div class="badges"><b
+  47 |                  :class="`priority ${t.priority?.toLowerCase()}`">{{ t.priority }}</b><span>{{ t.department || 'No
+     |                                                                                                 ^
+  48 |                  department'}}</span></div>
+  49 |              <h4>{{ t.title }}</h4>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:29 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:17)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:47:95
+  45 |            <article v-for="t in c.tickets" :key="t.id" class="card">
+  46 |              <div class="badges"><b
+  47 |                  :class="`priority ${t.priority?.toLowerCase()}`">{{ t.priority }}</b><span>{{ t.department || 'No
+     |                                                                                                 ^
+  48 |                  department'}}</span></div>
+  49 |              <h4>{{ t.title }}</h4>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:29 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:17)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:47:95
+  45 |            <article v-for="t in c.tickets" :key="t.id" class="card">
+  46 |              <div class="badges"><b
+  47 |                  :class="`priority ${t.priority?.toLowerCase()}`">{{ t.priority }}</b><span>{{ t.department || 'No
+     |                                                                                                 ^
+  48 |                  department'}}</span></div>
+  49 |              <h4>{{ t.title }}</h4>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:29 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:17)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:47:95
+  45 |            <article v-for="t in c.tickets" :key="t.id" class="card">
+  46 |              <div class="badges"><b
+  47 |                  :class="`priority ${t.priority?.toLowerCase()}`">{{ t.priority }}</b><span>{{ t.department || 'No
+     |                                                                                                 ^
+  48 |                  department'}}</span></div>
+  49 |              <h4>{{ t.title }}</h4>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:29 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:17)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:47:95
+  45 |            <article v-for="t in c.tickets" :key="t.id" class="card">
+  46 |              <div class="badges"><b
+  47 |                  :class="`priority ${t.priority?.toLowerCase()}`">{{ t.priority }}</b><span>{{ t.department || 'No
+     |                                                                                                 ^
+  48 |                  department'}}</span></div>
+  49 |              <h4>{{ t.title }}</h4>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:29 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:17)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:47:95
+  45 |            <article v-for="t in c.tickets" :key="t.id" class="card">
+  46 |              <div class="badges"><b
+  47 |                  :class="`priority ${t.priority?.toLowerCase()}`">{{ t.priority }}</b><span>{{ t.department || 'No
+     |                                                                                                 ^
+  48 |                  department'}}</span></div>
+  49 |              <h4>{{ t.title }}</h4>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:30 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:17)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:47:95
+  45 |            <article v-for="t in c.tickets" :key="t.id" class="card">
+  46 |              <div class="badges"><b
+  47 |                  :class="`priority ${t.priority?.toLowerCase()}`">{{ t.priority }}</b><span>{{ t.department || 'No
+     |                                                                                                 ^
+  48 |                  department'}}</span></div>
+  49 |              <h4>{{ t.title }}</h4>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:30 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:17)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:47:95
+  45 |            <article v-for="t in c.tickets" :key="t.id" class="card">
+  46 |              <div class="badges"><b
+  47 |                  :class="`priority ${t.priority?.toLowerCase()}`">{{ t.priority }}</b><span>{{ t.department || 'No
+     |                                                                                                 ^
+  48 |                  department'}}</span></div>
+  49 |              <h4>{{ t.title }}</h4>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:30 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:17)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:47:95
+  45 |            <article v-for="t in c.tickets" :key="t.id" class="card">
+  46 |              <div class="badges"><b
+  47 |                  :class="`priority ${t.priority?.toLowerCase()}`">{{ t.priority }}</b><span>{{ t.department || 'No
+     |                                                                                                 ^
+  48 |                  department'}}</span></div>
+  49 |              <h4>{{ t.title }}</h4>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:30 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:17)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:47:95
+  45 |            <article v-for="t in c.tickets" :key="t.id" class="card">
+  46 |              <div class="badges"><b
+  47 |                  :class="`priority ${t.priority?.toLowerCase()}`">{{ t.priority }}</b><span>{{ t.department || 'No
+     |                                                                                                 ^
+  48 |                  department'}}</span></div>
+  49 |              <h4>{{ t.title }}</h4>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:31 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:17)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:47:95
+  45 |            <article v-for="t in c.tickets" :key="t.id" class="card">
+  46 |              <div class="badges"><b
+  47 |                  :class="`priority ${t.priority?.toLowerCase()}`">{{ t.priority }}</b><span>{{ t.department || 'No
+     |                                                                                                 ^
+  48 |                  department'}}</span></div>
+  49 |              <h4>{{ t.title }}</h4>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:31 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:17)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:47:95
+  45 |            <article v-for="t in c.tickets" :key="t.id" class="card">
+  46 |              <div class="badges"><b
+  47 |                  :class="`priority ${t.priority?.toLowerCase()}`">{{ t.priority }}</b><span>{{ t.department || 'No
+     |                                                                                                 ^
+  48 |                  department'}}</span></div>
+  49 |              <h4>{{ t.title }}</h4>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)
+9:44:31 PM [vite] Internal server error: Error parsing JavaScript expression: Unterminated string constant. (1:17)
+  Plugin: vite:vue
+  File: C:/enterprise_helpdesk/frontend/src/App.vue:47:95
+  45 |            <article v-for="t in c.tickets" :key="t.id" class="card">
+  46 |              <div class="badges"><b
+  47 |                  :class="`priority ${t.priority?.toLowerCase()}`">{{ t.priority }}</b><span>{{ t.department || 'No
+     |                                                                                                 ^
+  48 |                  department'}}</span></div>
+  49 |              <h4>{{ t.title }}</h4>
+      at createCompilerError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at emitError (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3040:5)
+      at createExp (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3033:7)
+      at Object.oninterpolation (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2373:16)
+      at Tokenizer.stateInterpolationClose (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:596:18)
+      at Tokenizer.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1097:16)
+      at Object.baseParse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3079:13)
+      at Object.parse (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:916:23)
+      at Object.parse$1 [as parse] (C:\enterprise_helpdesk\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1918:24)
+      at createDescriptor (file:///C:/enterprise_helpdesk/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:47:42)

@@ -2,6 +2,7 @@ package com.stk.ticket_service.mapper;
 
 import com.stk.ticket_service.dto.TicketResponse;
 import com.stk.ticket_service.model.Ticket;
+import java.time.LocalDate;
 import java.util.UUID;
 import org.junit.jupiter.api.Test;
 import org.mapstruct.factory.Mappers;
@@ -21,10 +22,16 @@ class TicketMapperTest {
         ticket.setDescription("Printer is offline");
         ticket.setStatus("OPEN");
         ticket.setPriority("HIGH");
+        ticket.setDepartment("IT");
+        ticket.setAssignedTo("agent@example.com");
+        ticket.setDueDate(LocalDate.of(2026, 12, 15));
 
         TicketResponse response = mapper.toResponse(ticket);
 
-        assertEquals(new TicketResponse(id.toString(), "Printer issue", "Printer is offline", "OPEN"), response);
+        assertEquals(new TicketResponse(
+            id.toString(), "Printer issue", "Printer is offline", "OPEN", "IT",
+            "agent@example.com", LocalDate.of(2026, 12, 15), "HIGH"
+        ), response);
     }
 
     @Test
