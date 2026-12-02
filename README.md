@@ -1,6 +1,5 @@
 # Enterprise Helpdesk
 
-<<<<<<< Updated upstream
 ## Local environment
 
 The repository root contains `.env.example`. Copy it to `.env` if you do not
@@ -56,65 +55,12 @@ sh ./gradlew bootRun
 ```
 
 Windows PowerShell:
-=======
-Enterprise Helpdesk is a small microservice-based support-ticket application. It includes a Vue 3 user interface, a ticket API, JWT-based authentication, and a notification-service foundation.
-
-## Services
-
-| Component | Technology | Default URL / port | Purpose |
-| --- | --- | --- | --- |
-| `frontend` | Vue 3 + Vite | `http://localhost:5173` | Sign-in, registration, and ticket management UI |
-| `ticket-service` | Spring Boot + JPA | `http://localhost:8081` | Creates, lists, updates, and deletes tickets |
-| `auth-service` | Spring Boot + JPA + Spring Security | `http://localhost:8083` | Registers users, verifies BCrypt passwords, and issues JWT access tokens |
-| `notification-service` | Spring Boot | `http://localhost:8082` | Reserved for notification delivery features |
-| PostgreSQL | PostgreSQL 17 | `5432` / `5433` with Docker | Persistent application storage |
-
-## Prerequisites
-
-- Java 25
-- Node.js 24+ and npm
-- PostgreSQL 17, either installed locally or started with Docker Desktop
-- Docker Desktop only if you use the provided Compose database containers
-
-## Quick start
-
-### 1. Start PostgreSQL
-
-With Docker Desktop running:
-
-```powershell
-docker compose up -d
-```
-
-This starts:
-
-- `ticket_db` at `localhost:5432`
-- `auth_db` at `localhost:5433`
-
-The local development credentials are `postgres` / `1234`.
-
-If PostgreSQL is installed locally on port `5432`, create the required databases instead:
-
-```powershell
-createdb -U postgres ticket_db
-createdb -U postgres auth_db
-```
-
-When both databases use the local server at port `5432`, set this before starting the auth service:
-
-```powershell
-$env:AUTH_DB_URL = 'jdbc:postgresql://localhost:5432/auth_db'
-```
-
-### 2. Run the ticket service
->>>>>>> Stashed changes
 
 ```powershell
 cd ticket-service
 .\gradlew.bat bootRun
 ```
 
-<<<<<<< Updated upstream
 Port 8081 is already occupied in this workspace, so Ticket Service defaults to
 18081 through `.env`. Run the other services from their folders in separate
 terminals:
@@ -193,136 +139,18 @@ for the browser portal; defaults include the configured localhost ticket port.
 Access tokens remain usable until expiry after logout/account deactivation;
 `/auth/me` additionally checks the current account state. Existing tickets with
 no `created_by` are left untouched and are not exposed as a user's own tickets.
-This step implements login and submission; Kafka notifications and the gateway
-remain separate phases of the blueprint.
-=======
-Check it at `http://localhost:8081/tickets/health`.
+## Vue and ticket notifications
 
-### 3. Run the auth service
+Set `NOTIFICATION_DELIVERY_KEY` in the ignored root `.env` to a separate random
+value generated with `openssl rand -hex 32`. The ticket service saves a pending
+event in the same database transaction as each creation, update, or deletion.
+It retries delivery to the notification service, which stores each event once.
+Use HTTPS for service-to-service delivery outside a trusted local environment.
 
-From the repository root:
+Run `bash gradlew bootRun` from each service directory. In `frontend`, run
+`npm ci` and `npm run dev`. Open http://127.0.0.1:5174. Vite reads service ports
+from the root `.env`. Set `HELPDESK_UI_PORT` to choose another available port.
 
-```powershell
-.\ticket-service\gradlew.bat -p .\auth-service bootRun
-```
-
-The auth service is available at `http://localhost:8083`.
-
-### 4. Run the Vue frontend
-
-```powershell
-cd frontend
-npm install
-npm run dev
-```
-
-Open `http://localhost:5173`. Register an account or sign in, then manage tickets from the dashboard.
-
-Vite proxies frontend calls to the local services:
-
-- `/api/*` → ticket service (`8081`)
-- `/auth-api/*` → auth service (`8083`)
-
-## API
-
-### Authentication
-
-| Method | Endpoint | Description |
-| --- | --- | --- |
-| `POST` | `/auth/register` | Creates a user and returns a JWT access token |
-| `POST` | `/auth/login` | Authenticates a user and returns a JWT access token |
-
-Authentication request body:
-
-```json
-{
-  "email": "agent@example.com",
-  "password": "at-least-8-characters"
-}
-```
-
-### Tickets
-
-| Method | Endpoint | Description |
-| --- | --- | --- |
-| `GET` | `/tickets/health` | Ticket service health message |
-| `GET` | `/tickets` | Lists all tickets |
-| `GET` | `/tickets/{id}` | Gets one ticket |
-| `POST` | `/tickets` | Creates a ticket |
-| `PATCH` | `/tickets/{id}` | Updates ticket fields or status |
-| `PATCH` | `/tickets/{id}/delete` | Deletes a ticket |
-
-Example create-ticket payload:
-
-```json
-{
-  "title": "Printer is offline",
-  "description": "The printer in Finance does not respond.",
-  "status": "OPEN"
-}
-```
-
-Allowed UI ticket statuses are `OPEN`, `IN_PROGRESS`, `RESOLVED`, and `CLOSED`.
-
-## Configuration
-
-### Auth service
-
-| Variable | Purpose |
-| --- | --- |
-| `AUTH_DB_URL` | PostgreSQL JDBC URL |
-| `AUTH_DB_USERNAME` | Database username |
-| `AUTH_DB_PASSWORD` | Database password |
-| `AUTH_JWT_SECRET` | Base64-encoded signing secret, at least 32 bytes |
-| `AUTH_JWT_EXPIRATION_MS` | JWT lifetime in milliseconds; default: `3600000` |
-
-Set a unique `AUTH_JWT_SECRET` before deploying. The checked-in value is suitable only for local development.
-
-### Frontend
-
-For separately hosted services, create `frontend/.env.local`:
-
-```env
-VITE_TICKET_API_URL=https://api.example.com
-VITE_AUTH_API_URL=https://auth.example.com
-```
-
-## Tests and build checks
-
-Run these from the repository root unless otherwise indicated:
-
-```powershell
-# Auth service unit tests
-.\ticket-service\gradlew.bat -p .\auth-service test
-
-# Ticket service tests
-.\ticket-service\gradlew.bat test
-
-# Frontend API-client tests
-cd frontend
-npm test
-
-# Frontend production build
-npm run build
-```
-
-## Project layout
-
-```text
-enterprise_helpdesk/
-├── auth-service/           # User registration, password hashing, JWT tokens
-├── ticket-service/         # Ticket CRUD API
-├── notification-service/   # Notification service foundation
-├── frontend/               # Vue 3/Vite interface
-├── docker-compose.yml      # PostgreSQL containers for local development
-└── runtime-logs/           # Local process logs, created only when services are run
-```
-
-## Production notes
-
-- Use managed PostgreSQL or secure database credentials; do not retain the local defaults.
-- Use a unique, securely stored `AUTH_JWT_SECRET`.
-- Serve the Vue `dist/` output through a web server or CDN.
-- Configure CORS or an API gateway when the frontend and APIs are hosted on different origins.
-- The current Vue client sends its JWT as a Bearer token; add JWT validation to downstream services before exposing ticket endpoints publicly.
->>>>>>> Stashed changes
+Signed-in users see their 50 latest ticket notifications. The Vue board and feed
+refresh every five seconds while the tab is visible and on return to the tab.
+New changes generate notifications from installation onward.

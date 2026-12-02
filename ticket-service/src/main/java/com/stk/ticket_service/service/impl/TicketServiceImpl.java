@@ -5,6 +5,8 @@ import com.stk.ticket_service.dto.TicketResponse;
 import com.stk.ticket_service.dto.UpdateTicketResponse;
 import com.stk.ticket_service.mapper.TicketMapper;
 import com.stk.ticket_service.model.Ticket;
+import com.stk.ticket_service.notification.TicketEvent;
+import com.stk.ticket_service.notification.TicketEventRepository;
 import com.stk.ticket_service.repository.TicketRepository;
 import com.stk.ticket_service.service.TicketService;
 import jakarta.transaction.Transactional;
@@ -21,7 +23,10 @@ public class TicketServiceImpl implements TicketService {
     private final TicketRepository ticketRepository;
     private final TicketMapper ticketMapper;
 
-    public TicketServiceImpl(TicketRepository ticketRepository, TicketMapper ticketMapper) {
+    private final TicketEventRepository events;
+
+    public TicketServiceImpl(TicketRepository ticketRepository, TicketMapper ticketMapper, TicketEventRepository events) {
+        this.events = events;
         this.ticketRepository = ticketRepository;
         this.ticketMapper = ticketMapper;
     }
@@ -41,7 +46,7 @@ public class TicketServiceImpl implements TicketService {
             Ticket ticket = new Ticket();
             ticket.setTitle(createTicketResponse.title());
             ticket.setDescription(createTicketResponse.description());
-            ticket.setStatus(createTicketResponse.status() == null ? "OPEN" : createTicketResponse.status());
+            ticket.setStatus("OPEN");
             ticket.setDepartment(createTicketResponse.department());
             ticket.setAssignedTo(createTicketResponse.assignedTo());
             ticket.setDueDate(createTicketResponse.dueDate());
@@ -49,7 +54,9 @@ public class TicketServiceImpl implements TicketService {
             ticket.setCreatedBy(currentUserId());
             ticket.setUpdatedBy(ticket.getCreatedBy());
 
-            return ticketMapper.toResponse(ticketRepository.save(ticket));
+            Ticket saved = ticketRepository.save(ticket);
+            recordEvent(saved, "created");
+            return ticketMapper.toResponse(saved);
         } catch (IllegalArgumentException e) {
             throw new RuntimeException("Invalid input: " + e.getMessage());
         }
@@ -96,7 +103,9 @@ public class TicketServiceImpl implements TicketService {
                 ticket.setPriority(updateTicketResponse.priority());
             }
 
-            return ticketMapper.toResponse(ticketRepository.save(ticket));
+            Ticket saved = ticketRepository.save(ticket);
+            recordEvent(saved, "updated");
+            return ticketMapper.toResponse(saved);
         } catch (IllegalArgumentException e) {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Invalid ticket ID");
         }
@@ -108,6 +117,7 @@ public class TicketServiceImpl implements TicketService {
         try {
             Ticket ticket = ticketRepository.findByIdAndCreatedBy(UUID.fromString(id), currentUserId())
                     .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Ticket not found"));
+            recordEvent(ticket, "deleted");
             ticketRepository.delete(ticket);
         } catch (IllegalArgumentException e) {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Invalid ticket ID");
@@ -120,6 +130,10 @@ public class TicketServiceImpl implements TicketService {
                 .map(ticketMapper::toResponse)
                 .toList();
     }
+    private void recordEvent(Ticket ticket, String action) {
+        events.save(new TicketEvent(ticket.getCreatedBy(), ticket.getId(), ticket.getTitle(), action));
+    }
+
     private UUID currentUserId() {
         var authentication = SecurityContextHolder.getContext().getAuthentication();
         if (authentication == null || !authentication.isAuthenticated())

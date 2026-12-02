@@ -1,6 +1,5 @@
 package com.stk.auth_service.service;
 
-<<<<<<< Updated upstream
 import com.stk.auth_service.dto.*;
 import com.stk.auth_service.mapper.UserMapper;
 import com.stk.auth_service.model.User;
@@ -18,23 +17,10 @@ import org.springframework.security.oauth2.jose.jws.MacAlgorithm;
 import org.springframework.security.oauth2.jwt.*;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
-=======
-import com.stk.auth_service.dto.AuthResponse;
-import com.stk.auth_service.dto.LoginRequest;
-import com.stk.auth_service.dto.RegisterRequest;
-import com.stk.auth_service.dto.UserResponse;
-import com.stk.auth_service.model.AppUser;
-import com.stk.auth_service.repository.UserRepository;
-import java.util.Locale;
-import org.springframework.http.HttpStatus;
-import org.springframework.security.crypto.password.PasswordEncoder;
-import org.springframework.stereotype.Service;
->>>>>>> Stashed changes
 import org.springframework.web.server.ResponseStatusException;
 
 @Service
 public class AuthService {
-<<<<<<< Updated upstream
     private final UserRepository repository;
     private final UserMapper mapper;
     private final PasswordEncoder passwords;
@@ -90,45 +76,5 @@ public class AuthService {
         User user = repository.findById(UUID.fromString(id)).filter(u -> u.isActive() && !u.isDeleted())
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.UNAUTHORIZED, "Account unavailable"));
         return mapper.toResponse(user);
-=======
-    private final UserRepository userRepository;
-    private final PasswordEncoder passwordEncoder;
-    private final JwtService jwtService;
-
-    public AuthService(UserRepository userRepository, PasswordEncoder passwordEncoder, JwtService jwtService) {
-        this.userRepository = userRepository;
-        this.passwordEncoder = passwordEncoder;
-        this.jwtService = jwtService;
-    }
-
-    public AuthResponse register(RegisterRequest request) {
-        String email = normalizeEmail(request.email());
-        if (userRepository.existsByEmailIgnoreCase(email)) {
-            throw new ResponseStatusException(HttpStatus.CONFLICT, "An account already exists for this email.");
-        }
-
-        AppUser user = new AppUser();
-        user.setEmail(email);
-        user.setPasswordHash(passwordEncoder.encode(request.password()));
-        return authenticate(userRepository.save(user));
-    }
-
-    public AuthResponse login(LoginRequest request) {
-        AppUser user = userRepository.findByEmailIgnoreCase(normalizeEmail(request.email()))
-            .orElseThrow(() -> new ResponseStatusException(HttpStatus.UNAUTHORIZED, "Invalid email or password."));
-
-        if (!passwordEncoder.matches(request.password(), user.getPasswordHash())) {
-            throw new ResponseStatusException(HttpStatus.UNAUTHORIZED, "Invalid email or password.");
-        }
-        return authenticate(user);
-    }
-
-    private AuthResponse authenticate(AppUser user) {
-        return new AuthResponse(jwtService.createToken(user), "Bearer", jwtService.getExpirationSeconds(), UserResponse.fromUser(user));
-    }
-
-    private String normalizeEmail(String email) {
-        return email.trim().toLowerCase(Locale.ROOT);
->>>>>>> Stashed changes
     }
 }

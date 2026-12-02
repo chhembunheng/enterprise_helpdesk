@@ -1,15 +1,13 @@
 # Enterprise Helpdesk frontend
 
-Vue 3/Vite frontend for the Ticket Service.
+Start the three Spring services using the [project setup](../README.md).
+Run `npm ci` and `npm run dev` in this directory and open http://127.0.0.1:5174.
 
-## Run locally
+Register with a username and email, then sign in with your username.
+The board and Notifications panel update every five seconds while visible.
+The dev server reads the configured service ports from the root `.env`.
+A production web server must route `/auth-api/`, `/api/`, and
+`/notification-api/notifications` to their corresponding services with
+the frontend prefix removed. The notification ingestion endpoint is internal.
 
-1. Start PostgreSQL, the Spring ticket service on port `8081`, and the auth service on port `8083`.
-2. From this directory, run `npm install` and then `npm run dev`.
-3. Open `http://localhost:5173`.
-
-Vite proxies `/api/*` to the ticket service and `/auth-api/*` to the auth service. For separately deployed APIs, set `VITE_TICKET_API_URL` and `VITE_AUTH_API_URL` to their base URLs.
-
-## Checks
-
-Run `npm test` for the API client tests and `npm run build` for a production build.
+Run `npm test` and `npm run build` to check the client.
